@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Somos Mútua — 2026</title>
+<meta property="og:title" content="2026 foi o primeiro passo. — Somos Mútua">
+<meta property="og:description" content="Uma reflexão de Pedro Calabrez para fechar o ano.">
+<meta property="og:image" content="https://somos-mutua.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://somos-mutua.vercel.app"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+p{text-wrap:balance}
+h1,h2{white-space:nowrap;width:max-content}
+body{overflow-x:hidden}
+body{background:#05070d;color:#dfe5f2;font-family:"Helvetica Neue",Inter,Arial,sans-serif;overflow-x:hidden}
+ .bg{position:fixed;inset:0;z-index:-2;background:
+radial-gradient(70% 55% at 100% 0%,#dfe8ff 0%,#a8bdf2 18%,#5d78bd 38%,#1b2a55 58%,transparent 78%),
+radial-gradient(75% 60% at 0% 100%,#eef3ff 0%,#b9cbf7 20%,#6a86cc 40%,#1c2c5a 60%,transparent 80%),
+#04060b;filter:blur(40px);transform:scale(1.1)}
+.tiles{position:absolute;left:0;top:0;height:min(100vh,1000px);opacity:.084;mix-blend-mode:luminosity;pointer-events:none;z-index:-1;-webkit-mask:linear-gradient(90deg,#000,transparent 90%)}
+.tiles2{position:absolute;right:0;bottom:0;height:70vh;transform:scaleX(-1);opacity:.07;mix-blend-mode:luminosity;pointer-events:none;-webkit-mask:linear-gradient(90deg,#000,transparent 90%)}
+.sign img{height:26px;width:auto;opacity:.95}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.18;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.herobox{position:relative;overflow:hidden}
+.tbox{position:relative;display:inline-block;align-self:flex-start}
+.neon{position:absolute;left:26.4vw;top:2.2vw;width:93vw;max-width:none;mix-blend-mode:screen;pointer-events:none;z-index:-1;-webkit-mask:radial-gradient(closest-side,#000 70%,transparent)}
+.hero{position:relative}
+.sign{display:flex;justify-content:center;gap:28px;padding:40px 6vw 56px;}
+.sign span{font-weight:800;letter-spacing:.02em;font-size:20px;opacity:.9}
+.mono{font-family:"SF Mono",Menlo,monospace;font-weight:300;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;line-height:1.5}
+.grad{background:linear-gradient(90deg,#b9c6e4,#f0f2f6 45%,#8c9cc4);-webkit-background-clip:text;color:transparent}
+.wrap{max-width:1180px;margin:0 auto;padding:0 6vw}
+.bar{display:flex;justify-content:space-between;padding:32px 6vw}
+.hero{--F:clamp(36px,10.5vw,176px);display:flex;flex-direction:column;gap:40px;padding-top:38vw;padding-bottom:10vh}
+h1{font-size:clamp(36px,10.5vw,176px);font-weight:500;letter-spacing:-.045em;line-height:.9}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.lead{font-weight:300;font-size:clamp(15px,1.5vw,20px);line-height:1.35;max-width:600px;opacity:.85}
+.line{height:1px;background:rgba(255,255,255,.12);margin:0 6vw}
+.film{padding:6vh 0 8vh}
+.film .row{margin-bottom:36px}
+.player{position:relative;aspect-ratio:16/9;border-radius:4px;overflow:hidden;box-shadow:0 50px 140px rgba(0,0,0,.55)}
+.player video{width:100%;height:100%;display:block;background:#000}
+.cover{position:absolute;inset:0;cursor:pointer;background:url(calabrez.png) 52% 40%/cover}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,7,13,.55),transparent 45%)}
+.play{position:absolute;left:4%;bottom:7%;display:flex;align-items:center;gap:16px}
+.btn{width:68px;height:68px;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center}
+.btn:after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.play .mono{opacity:.95}
+.cap{display:flex;justify-content:space-between;margin-top:18px}
+.end{padding-top:10vh;display:flex;flex-direction:column;gap:40px;padding-bottom:10vh}
+h2{font-size:clamp(36px,10.5vw,176px);font-weight:500;letter-spacing:-.045em;line-height:.9}
+@media(max-width:700px){.row{flex-direction:column;align-items:flex-start}h2{font-size:clamp(36px,10.5vw,176px);font-weight:500;letter-spacing:-.045em;line-height:.9}}
+</style></head><body>
+<div class="bg"></div><div class="grain"></div>
+
+<img class="tiles" src="quadrados.png" alt=""><div class="herobox"><img class="neon" src="minerva.jpg" alt=""><section class="wrap hero">
+ <div class="tbox"><h1 class="grad">2026 foi o<br>primeiro passo.</h1></div>
+ <div class="row">
+  <p class="lead">Um ano de incentivo, aprendizado e reconhecimento. Para fechar, uma reflexão que&nbsp;fica.</p>
+  <span class="mono">Role ↓</span>
+ </div>
+</section></div>
+
+<section class="wrap film" id="film">
+ <div class="row">
+  <span class="mono">Reflexão<br>Pedro Calabrez</span>
+  <span class="mono" style="text-align:right">Palestrante<br>Somos Mútua</span>
+ </div>
+ <div class="player">
+  <video id="v" src="video.mp4" controls playsinline preload="metadata"></video>
+  <div class="cover" onclick="this.remove();v.play()">
+   <div class="play"><div class="btn"></div><span class="mono">Assista · 01:22</span></div>
+  </div>
+ </div>
+ <div class="cap mono"><span>Somos Mútua — construindo o nosso legado</span><span>2026 → 2027</span></div>
+</section>
+
+
+<section class="wrap end" id="end" style="position:relative"><img class="tiles2" src="quadrados.png" alt="">
+ <h2 class="grad">2027 vem<br>com muito mais.</h2>
+ <div class="row"><p class="lead">Mais conhecimento, mais reconhecimento e mais evolução.&nbsp;Juntos.</p></div>
+</section>
+
+<div class="bar mono"><span>Somos Mútua<br>Construindo o nosso legado</span><span>2026 → 2027</span></div>
+<div class="sign"><img src="logos.png" alt="CONFEA · CREA · Mútua"></div>
+</body></html>
